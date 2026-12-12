@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the.techwizor.workers.dev/sitemap.xml
