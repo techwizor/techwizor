@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techwizor | Digital Marketing Agency for Growing US Businesses</title>
+<meta name="description" content="Techwizor turns ideas into impact and clicks into customers. Strategy, SEO, paid ads, social, creative and web for growing US businesses.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--soft:#F5F5F7;--charcoal:#1D1D1F;--black:#000;--blue:#0071E3;--blue-h:#338DE9;--grey:#6E6E73;--line:#E2E2E3;--blue-t:#CCE3F9}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--charcoal);background:var(--white);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:112px 0}
+.alt{background:var(--soft)}
+.dark{background:var(--black);color:#fff}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(38px,5.4vw,64px);font-weight:800}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:700;margin-bottom:16px}
+h3{font-size:21px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+.lead{font-size:19px;color:var(--grey);max-width:620px}
+.head{margin-bottom:56px}
+.btn{display:inline-block;font:600 16px Manrope,sans-serif;padding:14px 28px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-p{background:var(--blue);color:#fff}.btn-p:hover{background:var(--blue-h)}
+.btn-s{background:var(--soft);color:var(--charcoal)}.btn-s:hover{background:var(--line)}
+.btn-o{background:#fff;border-color:var(--line);color:var(--charcoal)}.btn-o:hover{border-color:var(--blue);color:var(--blue)}
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav img{height:30px;width:auto}
+.nav ul{display:flex;gap:32px;list-style:none;padding:0}
+.nav ul a{color:var(--charcoal);font-weight:600;font-size:15px}.nav ul a:hover{color:var(--blue)}
+.nav .btn{padding:10px 22px;font-size:15px}
+/* hero */
+.hero{padding:88px 0 112px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.hero p.lead{margin:24px 0 32px}
+.tag{margin-top:32px;font-size:14px;color:var(--grey)}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px}
+.card.flat{background:var(--soft);border-color:transparent}
+form h3{margin-bottom:4px}form p{color:var(--grey);font-size:15px;margin-bottom:20px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+input,textarea{width:100%;font:500 16px Manrope,sans-serif;padding:13px 16px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:16px;background:#fff;color:var(--charcoal)}
+input:focus,textarea:focus{outline:none;border-color:var(--blue)}
+form .btn{width:100%}
+/* grids */
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.need .num{font-size:14px;font-weight:700;color:var(--blue);margin-bottom:12px}
+.need p,.svc p,.why p{color:var(--grey);font-size:16px}
+.need a{display:inline-block;margin-top:16px;font-weight:600}
+.need a::after{content:" →"}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--blue);display:grid;place-items:center;margin-bottom:20px}
+.ico img{width:28px;height:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{font-size:13px;font-weight:600;background:var(--soft);color:var(--grey);padding:6px 12px;border-radius:999px}
+.pill{text-align:center}
+.pill h3{font-size:19px;margin-bottom:6px}.pill p{color:var(--grey);font-size:15px}
+/* process */
+.dark h2{color:#fff}.dark .lead{color:#A8A8AB}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.step{border-top:2px solid #4A4A4C;padding-top:20px}
+.step .n{color:var(--blue-h);font-weight:700;font-size:14px}
+.step .d{font-size:13px;color:#8B8B8F;margin:4px 0 10px}
+.step h3{font-size:19px;color:#fff}
+.step p{font-size:15px;color:#A8A8AB}
+.why .n{font-weight:700;color:var(--blue);font-size:14px;margin-bottom:10px}
+/* faq */
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--grey)}
+/* cta + footer */
+.cta{text-align:center}.cta .lead{margin:0 auto 32px}
+.cta .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--soft);padding:72px 0 32px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;margin-bottom:48px}
+footer img{height:30px;width:auto;margin-bottom:16px}
+footer h4{font-size:14px;margin-bottom:12px}
+footer ul{list-style:none;padding:0}footer li{margin-bottom:8px}
+footer a{color:var(--grey)}footer a:hover{color:var(--blue)}
+.copy{border-top:1px solid var(--line);padding-top:24px;color:var(--grey);font-size:14px}
+@media(max-width:960px){
+ section{padding:72px 0}
+ .hero .wrap,.g2,.fgrid{grid-template-columns:1fr}
+ .g4,.g3{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .nav ul{display:none}
+}
+@media(max-width:600px){.g4,.g3,.steps{grid-template-columns:1fr}.card{padding:24px}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a href="#top"><img src="assets/logo-dark.png" alt="Techwizor" width="190" height="30"></a>
+  <ul>
+   <li><a href="#services">Services</a></li>
+   <li><a href="#process">Process</a></li>
+   <li><a href="#why">Why Techwizor</a></li>
+   <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a class="btn btn-p" href="#contact">Book a discovery call</a>
+ </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Digital marketing agency</p>
+   <h1>We turn ideas into impact. Clicks into customers.</h1>
+   <p class="lead">Clear strategy, thoughtful creative and measurable marketing for growing US businesses. SEO, paid ads, social and web, planned and run by one team.</p>
+   <a class="btn btn-p" href="#contact">Book a discovery call</a>
+   <a class="btn btn-s" href="#services" style="margin-left:8px">Explore services</a>
+   <p class="tag">Plain advice. Careful work. Honest reporting.</p>
+  </div>
+  <form class="card" id="contact" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+   <h3>Book a discovery call</h3>
+   <p>Tell us a little about your business. We reply within one business day.</p>
+   <label for="name">Name</label><input id="name" name="name" required>
+   <label for="email">Work email</label><input id="email" name="email" type="email" required>
+   <label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel">
+   <button class="btn btn-p" type="submit">Let’s talk about your next step</button>
+  </form>
+ </div>
+</section>
+
+<section class="alt" id="needs">
+ <div class="wrap">
+  <div class="head">
+   <p class="eyebrow">Where to start</p>
+   <h2>Marketing for every stage of growth.</h2>
+   <p class="lead">Start with one channel or combine several. We recommend the mix that fits your goals, your budget and where your customers spend their time.</p>
+  </div>
+  <div class="g4">
+   <div class="card need"><div class="num">01</div><h3>I need a plan</h3><p>A clear strategy tied to leads and revenue, before a dollar is spent.</p><a href="#contact">Build my strategy</a></div>
+   <div class="card need"><div class="num">02</div><h3>I need to be found</h3><p>Show up on Google and in AI answers when customers search for what you sell.</p><a href="#contact">Grow my visibility</a></div>
+   <div class="card need"><div class="num">03</div><h3>I need more leads</h3><p>Reach people ready to act through paid ads and social, and track every dollar.</p><a href="#contact">Get more leads</a></div>
+   <div class="card need"><div class="num">04</div><h3>I need a site that converts</h3><p>Fast, mobile-friendly websites and landing pages built to turn visitors into customers.</p><a href="#contact">Upgrade my website</a></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="head" style="text-align:center">
+   <p class="eyebrow">Why invest in digital marketing</p>
+   <h2>Be found. Be chosen. Be measured.</h2>
+  </div>
+  <div class="g4">
+   <div class="pill"><h3>Found where it matters</h3><p>In search, in AI answers and on the feeds your buyers use.</p></div>
+   <div class="pill"><h3>Every dollar tracked</h3><p>You see where the budget went and what it did.</p></div>
+   <div class="pill"><h3>Results that compound</h3><p>Good content and search work keeps paying after it ships.</p></div>
+   <div class="pill"><h3>Scales with you</h3><p>We test first, then scale what works.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="services">
+ <div class="wrap">
+  <div class="head">
+   <p class="eyebrow">Services</p>
+   <h2>What we do.</h2>
+   <p class="lead">Six specialist services, one accountable team. Every channel works toward the same growth goal.</p>
+  </div>
+  <div class="g3">
+   <div class="card svc"><div class="ico"><img src="assets/icon-1.png" alt="" width="28" height="28"></div><h3>Strategy</h3><p>A plan tied to leads, sales and revenue. We map your market, funnel and competitors, then split spend across the channels that earn it.</p><div class="chips"><span>Competitor analysis</span><span>Funnel mapping</span><span>Budget plan</span></div></div>
+   <div class="card svc"><div class="ico"><img src="assets/icon-3.png" alt="" width="28" height="28"></div><h3>Search (SEO)</h3><p>Be the answer when customers search, on Google and in AI-generated results. We fix technical issues and build authority.</p><div class="chips"><span>Technical SEO</span><span>Local SEO</span><span>AI search</span></div></div>
+   <div class="card svc"><div class="ico"><img src="assets/icon-2.png" alt="" width="28" height="28"></div><h3>Paid ads</h3><p>Put your business in front of buyers who are ready to act. We run and refine campaigns, and track every dollar.</p><div class="chips"><span>Google &amp; Meta Ads</span><span>Remarketing</span><span>CRO</span></div></div>
+   <div class="card svc"><div class="ico"><img src="assets/icon-4.png" alt="" width="28" height="28"></div><h3>Social</h3><p>Reach people where they scroll and turn attention into enquiries, from content to paid social and community management.</p><div class="chips"><span>Content</span><span>Paid social</span><span>Community</span></div></div>
+   <div class="card svc"><div class="ico"><img src="assets/icon-5.png" alt="" width="28" height="28"></div><h3>Creative</h3><p>Thoughtful design and copy that explains your offer so a busy buyer gets it at once.</p><div class="chips"><span>Ad creative</span><span>Brand assets</span><span>Copywriting</span></div></div>
+   <div class="card svc"><div class="ico"><img src="assets/icon-6.png" alt="" width="28" height="28"></div><h3>Web</h3><p>Fast, mobile-friendly sites and landing pages built to turn visitors into customers.</p><div class="chips"><span>Websites</span><span>Landing pages</span><span>Tracking setup</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="process">
+ <div class="wrap">
+  <div class="head">
+   <p class="eyebrow">Our process</p>
+   <h2>The same five steps for every client.</h2>
+   <p class="lead">Whether you run a local business or a fast-growing brand.</p>
+  </div>
+  <div class="steps">
+   <div class="step"><div class="n">01</div><div class="d">Days 1 to 10</div><h3>Discovery &amp; audit</h3><p>We review your site, analytics, ad accounts and competitors to find the gaps.</p></div>
+   <div class="step"><div class="n">02</div><div class="d">Days 5 to 10</div><h3>Strategy &amp; roadmap</h3><p>Goals, KPIs, audience, channel mix and budget, in a prioritized plan.</p></div>
+   <div class="step"><div class="n">03</div><div class="d">Days 10 to 15</div><h3>Setup</h3><p>Tracking, analytics and campaign assets, ready with clear benchmarks.</p></div>
+   <div class="step"><div class="n">04</div><div class="d">Days 15 to 30</div><h3>Launch</h3><p>Campaigns roll out in stages, watched closely and adjusted early.</p></div>
+   <div class="step"><div class="n">05</div><div class="d">Ongoing</div><h3>Report &amp; optimize</h3><p>Monthly reports show what works. We scale it and plan what is next.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="why">
+ <div class="wrap">
+  <div class="head">
+   <p class="eyebrow">Why Techwizor</p>
+   <h2>We agree the numbers first, then report on them every month.</h2>
+  </div>
+  <div class="g3">
+   <div class="why"><div class="n">01</div><h3>Goals come first</h3><p>Every plan starts with a number you care about: leads, cost per sale or revenue from search.</p></div>
+   <div class="why"><div class="n">02</div><h3>Built for US businesses</h3><p>We understand local search, customer expectations and the pace of growing US companies.</p></div>
+   <div class="why"><div class="n">03</div><h3>Plain-English advice</h3><p>No jargon you have to decode. The point comes in the first sentence.</p></div>
+   <div class="why"><div class="n">04</div><h3>Reports you can read</h3><p>Monthly summaries of leads, sales and cost per result. If something underperforms, you hear it from us first.</p></div>
+   <div class="why"><div class="n">05</div><h3>Clear pricing and terms</h3><p>We explain what each service costs and how the agreement works before we begin.</p></div>
+   <div class="why"><div class="n">06</div><h3>One team</h3><p>The people who plan your campaigns also run them. No hand-offs, no gaps.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="faq">
+ <div class="wrap">
+  <div class="head">
+   <p class="eyebrow">FAQ</p>
+   <h2>What people ask us first.</h2>
+  </div>
+  <div class="faq">
+   <details><summary>How do I choose a digital marketing agency?</summary><p>Start with proof. Ask for case studies with real numbers and find out who will run your campaigns. A good agency explains how it reports results and what its pricing covers. If the answers feel vague, keep looking.</p></details>
+   <details><summary>How much do your services cost?</summary><p>It depends on your goals, the channels you need and how competitive your market is. After a free review of your website and marketing, we give you a clear quote showing what is included.</p></details>
+   <details><summary>Is an agency worth it for a small business?</summary><p>Often, yes, as long as the budget goes to the right place. We usually start with one or two channels that can bring in leads fastest and add more as results come in.</p></details>
+   <details><summary>How long does SEO take?</summary><p>SEO often takes a few months to show early movement, depending on competition and where your site starts. We will never guarantee a ranking.</p></details>
+   <details><summary>How soon will I see results?</summary><p>Paid ads can bring leads within weeks once tracking is set up. Email and content build over a few months. SEO usually takes longest. We set expectations for each channel at the start.</p></details>
+   <details><summary>Can you take over from my current agency?</summary><p>Yes. We review your site, ad accounts and tracking first, then plan a handover with no gaps. You keep ownership of your accounts and data throughout.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap">
+  <h2>Let’s talk about your next step.</h2>
+  <p class="lead">A short call, no obligation. We will tell you plainly where we think marketing can help.</p>
+  <div class="btns"><a class="btn btn-p" href="#contact">Book a discovery call</a></div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><img src="assets/logo-dark.png" alt="Techwizor" width="190" height="30"><p style="color:var(--grey)">We Turn Ideas Into Impact. Clicks Into Customers.</p></div>
+   <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></li><li><a href="tel:+10000000000">+1 (000) 000-0000</a></li></ul></div>
+  </div>
+  <p class="copy">© 2026 Techwizor. All rights reserved.</p>
+ </div>
+</footer>
+
+</body>
+</html>
